@@ -1,0 +1,54 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+client_secret*.json
+credentials.json
+*credentials*.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.qodo/
+.kimchi/
+*.log
+# Node / Frontend
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+.cache/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+# Large local model & data files
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.safetensors.*
+*.ckpt
+*.bin
+*.h5
+*.tflite
+*.wasm
+*.wav
+*.npy
+*.npz
